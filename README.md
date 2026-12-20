@@ -10,3 +10,6 @@
 1. 아이디어를 `ideas/` 폴더에 문서 1개(Markdown)로 정리합니다.
 2. 이슈 또는 PR로 의견을 나눕니다.
 3. 검토를 거쳐 실행할 프로젝트를 선정합니다.
+
+## 아이디어 목록
+- [001. 폐배터리 활용 ESS용 PCS 개발](ideas/001-second-life-battery-ess-pcs.md)
